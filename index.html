@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Holy Grail Layout</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <p>The header uses the default positioning, which is static. This means it stays in the normal document flow 
+            and appears at the top of the page in the order it is written in the HTML. Since no offsets like top 
+            or left are applied, the browser places it naturally above the navigation bar.</p>
+    </header>
+
+    <nav>
+        <p>The navigation bar uses position: fixed, which removes it from the normal document flow and locks 
+            it to the top of the viewport. This allows the nav bar to stay visible even when the user scrolls. The top property 
+            keeps it directly below the header, and z-index ensures it stays above other content.</p>
+    </nav>
+
+    <main>
+        <article>
+            <section>
+                <p> This section uses position: relative, which means it stays in the normal document flow but can be adjusted using offset properties. 
+                    It takes up the top half of the article and helps 
+                    demonstrate how relative positioning allows controlled movement without removing the element from the layout.</p>
+            </section>
+            <section>
+                <p>This section also uses position: relative, allowing it to remain in the document flow while responding to layout rules. 
+                    The grey border visually separates it from the section above, creating a clear vertical split within the article area.</p>
+            </section>
+        </article>
+
+        <aside>
+            <p>The aside uses position: relative, which keeps it aligned next to the article while still allowing future adjustments if needed. 
+                It remains part of the normal document flow, which ensures it stays correctly positioned alongside the main content.</p>
+        </aside>
+    </main>
+
+    <footer>
+  <p>The footer uses static positioning, which places it at the bottom of the 
+    page after the main content. Because it remains in the normal document flow, it stays underneath the 
+    article and aside sections without overlapping them.</p>
+</footer>
+
+</body>
+</html>
